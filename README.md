@@ -5,10 +5,10 @@
 </p>
 
 ## 🧑‍💻 Về mình
-- 🎓 Sinh viên đam mê **Toán học & Lập trình**  _đam mê vậy thôi chứ copy paste là chính_
-- 💡 Thích tìm tòi **AI, Data Science, Web Development**  _chủ yếu là search chat GPT_
-- 🎮 Sở thích: Chơi game, đọc sách công nghệ, viết code vui  _chill chill vậy đó ~_
-- 📍 Hiện tại sống và học tập tại Việt Nam  _còn sau này có khi là làm Grab hoặc Shipper_
+- 🎓 Sinh viên đam mê **Toán học & Lập trình**  _(đam mê vậy thôi chứ copy paste là chính)_
+- 💡 Thích tìm tòi **AI, Data Science, Web Development**  _(chủ yếu là search chat GPT)_
+- 🎮 Sở thích: Chơi game, đọc sách công nghệ, viết code vui  _(chill chill vậy đó ~)_
+- 📍 Hiện tại sống và học tập tại Việt Nam  _(còn sau này có khi là làm Grab hoặc Shipper)_
 
 ## 🚀 Kỹ năng
 
