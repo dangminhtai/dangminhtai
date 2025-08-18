@@ -41,16 +41,16 @@
 ---
 
 ## 📌 Dự án nổi bật
-- 🎯 [Hu Tao Discord Bot](https://github.com/username/hu-tao-bot) — Bot đa năng: chào mừng, chat AI, quản lý XP, anti-spam.  
-- 📊 [Order Management System](https://github.com/username/order-system) — Quản lý đơn hàng với Node.js, Express & SQL Server.  
-- 🧠 [AI Learning Roadmap](https://github.com/username/ai-roadmap) — Ghi chú học tập AI & Data Science.  
+- 🎯 [Hu Tao Discord Bot](https://github.com/dangminhtai/hu-tao-bot) — Bot đa năng: chào mừng, chat AI, quản lý XP, anti-spam.  
+- 📊 [Order Management System](https://github.com/dangminhtai/order-system) — Quản lý đơn hàng với Node.js, Express & SQL Server.  
+- 🧠 [AI Learning Roadmap](https://github.com/dangminhtai/ai-roadmap) — Ghi chú học tập AI & Data Science.  
 
 ---
 
 ## 📈 Thống kê GitHub
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=username&show_icons=true&theme=radical" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=username&layout=compact&theme=radical" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?dangminhtai=dangminhtai&show_icons=true&theme=radical" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?dangminhtai=dangminhtai&layout=compact&theme=radical" height="160"/>
 </p>
 
 ---
@@ -59,5 +59,5 @@
 <p align="center">
   <a href="mailto:minhtai@example.com"><img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge"/></a>
   <a href="https://linkedin.com/in/minhtai"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge"/></a>
-  <a href="https://github.com/username"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge"/></a>
+  <a href="https://github.com/dangminhtai"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge"/></a>
 </p>
