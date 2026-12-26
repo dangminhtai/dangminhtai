@@ -1,32 +1,24 @@
-<p align="center">
-  <img src="assets/ai-profile-banner.svg" width="100%" alt="Đặng Minh Tài | AI & Machine Learning | Computer Vision" />
-</p>
+# Đặng Minh Tài
 
-<p align="center">
-  <strong>Information Technology student, HCM-UTE | 2023–present · Aspiring AI/ML Engineer</strong><br/>
-  Building reproducible computer vision and machine learning systems.
-</p>
+I'm an Information Technology student at HCM-UTE in Vietnam. I train models on images and wearable-sensor data, then check where they fail. In early 2026 I interned at FPT Software, working on Odoo interfaces and API integrations.
 
-## Selected projects
+I'm looking for an **AI / machine learning internship**, remote included.
 
-<p align="center">
-  <a href="https://github.com/dangminhtai/isic2018UI"><img src="assets/project-segmentation.svg" width="680" alt="Skin Lesion Segmentation — U-Net B3, DeepLabV3+, D4 inference" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/dangminhtai/M1_PPG_DaLiA_23110148"><img src="assets/project-ppg.svg" width="680" alt="Activity and Heart Rate — PPG-DaLiA, signal modeling, ablation" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/dangminhtai/NhanDienBienBao"><img src="assets/project-traffic.svg" width="680" alt="Traffic Sign Recognition — GTSRB, CNN + SVM, OpenCV" /></a>
-</p>
+[Portfolio](https://dangminhtai.vercel.app/en/) · [CV](https://dangminhtai.vercel.app/en/cv/) · [LinkedIn](https://www.linkedin.com/in/minh-t%C3%A0i-%C4%91%E1%BA%B7ng-778822210/) · [Email](mailto:dmt826321@gmail.com)
 
-<p align="center"><sub>Academic research prototypes · <a href="https://github.com/dangminhtai?tab=repositories">Explore all projects →</a></sub></p>
+## Projects
 
-## Toolkit
+<table>
+  <tr>
+    <td width="33%"><a href="https://dangminhtai.vercel.app/en/projects/skin-lesion-segmentation/"><img src="assets/skin-lesion.jpg" alt="Skin lesion photo. The right half shows the area the model marked as lesion." /></a></td>
+    <td width="33%"><a href="https://dangminhtai.vercel.app/en/projects/activity-heart-rate/"><img src="assets/parameters.png" alt="Two separate models use 811,849 parameters. One shared model uses 422,665." /></a></td>
+    <td width="33%"><a href="https://dangminhtai.vercel.app/en/projects/traffic-sign-recognition/"><img src="assets/traffic-sign.jpg" alt="Road scene with a green box around a detected 50 km/h speed limit sign." /></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Skin lesion segmentation</b><br/><br/>DeepLabV3+ and U-Net in a Gradio app. DeepLabV3+ reached a Dice score of <b>0.907</b> on the validation set.<br/><br/><a href="https://github.com/dangminhtai/isic2018UI">Code</a> · <a href="https://dangminhtai.vercel.app/en/projects/skin-lesion-segmentation/">Write-up</a></td>
+    <td valign="top"><b>Activity and heart rate from a wearable</b><br/><br/>One 1D CNN for both tasks, tested on people it had not seen. It has <b>47.9% fewer parameters</b> than two models, for 0.12 bpm more heart-rate error.<br/><br/><a href="https://github.com/dangminhtai/M1_PPG_DaLiA_23110148">Code</a> · <a href="https://dangminhtai.vercel.app/en/projects/activity-heart-rate/">Write-up</a></td>
+    <td valign="top"><b>Traffic sign recognition</b><br/><br/>CNN features with an SVM classifier. <b>97.59% accuracy</b> on 12,630 GTSRB test images, but only 0.50 recall on pedestrian signs.<br/><br/><a href="https://github.com/dangminhtai/NhanDienBienBao">Code</a> · <a href="https://dangminhtai.vercel.app/en/projects/traffic-sign-recognition/">Write-up</a></td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="assets/ai-stack.svg" width="680" alt="Python, PyTorch, TensorFlow, OpenCV, Spark, Git" />
-</p>
-
-<p align="center">
-  FPT Software intern (2026) · <a href="mailto:dmt826321@gmail.com">Get in touch</a>
-</p>
+I mostly work in Python with PyTorch, TensorFlow, scikit-learn and OpenCV.
