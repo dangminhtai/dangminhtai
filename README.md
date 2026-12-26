@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Computer Science · HCM-UTE · Aspiring AI/ML Engineer</strong><br/>
+  <strong>Information Technology student, HCM-UTE | 2023–present · Aspiring AI/ML Engineer</strong><br/>
   Building reproducible computer vision and machine learning systems.
 </p>
 
